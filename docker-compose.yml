@@ -10,6 +10,7 @@ services:
       - /var/lib/onboardpi/data:/var/lib/postgresql/data
       - /etc/localtime:/etc/localtime:ro
   web:
+    build: ./web
     image: bgunson/onboardpi-web:latest
     restart: always
     ports: 
